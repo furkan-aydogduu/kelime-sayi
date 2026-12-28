@@ -37,6 +37,21 @@ const siteConfigs = [
 			 
 			 "--islem-tape-font-size": "10.5px"
 		}
+	},
+	
+	{
+		"url" : "https://furkan-aydogduu.github.io",
+		
+		"deviceType" : "mobile",
+		
+		"stylingParams" : {
+			
+			 "--font-size-scale" : "1.3",
+		
+			 "--zoom-factor" : "640px",
+			 
+			 "--islem-tape-font-size": "10.5px"
+		}
 	}
 	
 	/*
