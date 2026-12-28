@@ -1,0 +1,130 @@
+üç yüz elli beş
+
+yüz üç bin elli beş
+
+bir milyon iki yüz elli dokuz bin yedi yüz seksen bir
+
+----------------------------------------------------------------------------------------------
+basamağa => 10'lar basamağındaki saylar dahil değil
+
+
+(1-rakamı => if öncesi varsa ? (rakam -> (^100 basamak^3) : (rakam -> (^100^1000 basamak^3) ))
+
+(rakam -> basamak)
+
+(10'un katları -> rakam | (^100 basamak))
+
+(basamak -> rakam | 10'un katları | yüz-basamağı)
+
+(yüz-basamağı -> rakam | 10'un katları | basamak)
+
+(basamak sayı boyunca azalarak ilerlemeli & sonraki basamaklar mevcut basamaktan daha aşağıda başlayıp yükselerek ilerleyebilir)
+
+(token kendisini sonraki ilk tokenda tekrar edemez)
+
+
+basamak
+--------------
+yüz
+bin
+milyon
+milyar
+trilyon
+katrilyon
+
+
+onlar-basamak
+--------------
+on
+yirmi
+otuz
+kırk
+elli
+altmış
+yetmiş
+seksen
+doksan
+
+
+rakam
+--------------
+bir
+iki
+üç
+dört
+beş
+altı
+yedi
+sekiz
+dokuz
+
+
+
+
+	12345
+	on iki bin üç yüz kırk beş
+	
+	on bin iki bin üç yüz kırk beş
+	
+	tnd td sn td sn hd tnd sn
+	
+	tnd sn td sn hd tnd sn
+	
+	312345
+	üç yüz on iki bin üç yüz kırk beş
+	
+	üç yüz bin on  bin iki bin üç yüz kırk beş
+	
+	sn hd  td  tnd td  sn  td  sn hd  tnd  sn
+	
+	sn hd tnd sn td sn hd  tnd  sn
+	
+	1090120
+	
+	bir milyon doksan bin yüz yirmi
+	
+	sn
+	tnd
+	hd
+	sn
+	td
+	sn
+	tnd
+	hd
+	sn
+	
+	sn
+	tnd
+	hd
+	sn
+	td
+	sn
+	tnd
+	
+	
+		1 090 120
+	bir milyon doksan bin yüz yirmi
+	
+	1 001 003
+	bir milyon bin üç
+	
+	1 011 003
+	bir milyon on bir bin üç
+	
+	1 352 499
+	bir milyon üç yüz elli iki bin dört yüz doksan dokuz
+	
+	doksan
+	yüz
+	bin -
+	elli
+	yüz
+	milyon -
+	elli
+	bin -
+	trilyon -
+	
+	(yoksa && en büyükten küçükse) ||  
+	
+	1 001 050 000 000
+	

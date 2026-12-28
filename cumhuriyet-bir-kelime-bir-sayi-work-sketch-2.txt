@@ -1,0 +1,6 @@
+tdk sozluk apk dir -> cd /data/app/~~BYAMsGdL8nGWeSHwqNdWhA==/com.mobilsozluk-12vOCj5xDMEXkG5wgT7h7w==
+
+tdk sozluk copied apk dir -> cd /sdcard/tdksozluk/~~BYAMsGdL8nGWeSHwqNdWhA==
+
+
+Mozilla/5.0 (iPhone; CPU iPhone OS 18_7_10 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) CriOS/153.0.8010.24 Mobile/15E148 Safari/604.1
