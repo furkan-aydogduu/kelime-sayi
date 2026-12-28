@@ -46,9 +46,9 @@ const siteConfigs = [
 		
 		"stylingParams" : {
 			
-			 "--font-size-scale" : "1.3",
+			 "--font-size-scale" : "0.63",
 		
-			 "--zoom-factor" : "640px",
+			 "--zoom-factor" : "970px",
 			 
 			 "--islem-tape-font-size": "10.5px"
 		}
